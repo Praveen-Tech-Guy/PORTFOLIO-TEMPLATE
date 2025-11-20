@@ -1,0 +1,41 @@
+/* Hide default cursor on large screens */
+@media (min-width: 768px) {
+    body {
+        cursor: none;
+    }
+    
+    a, button, input, textarea {
+        cursor: none; /* We use custom JS to expand the custom cursor on hover */
+    }
+}
+
+/* Custom Cursor Elements */
+#cursor {
+    pointer-events: none;
+}
+
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom selection color to match theme */
+::selection {
+    background-color: #ccff00; /* Neon */
+    color: #000;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #000;
+}
+::-webkit-scrollbar-thumb {
+    background: #333;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #6366f1; /* Accent */
+}
